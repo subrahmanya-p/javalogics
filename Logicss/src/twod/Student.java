@@ -142,7 +142,7 @@ public class Student {
 
 	public void SortById() {
 		for (int i = 0; i < arr.length; i++) {
-			for (int j = 0; j < arr[i].length ; j++) {
+			for (int j = 0; j < arr[i].length; j++) {
 				for (int j2 = 0; j2 < arr[i].length - j - 1; j2++) {
 					if (arr[i][j2].id > arr[i][j2 + 1].id) {
 						Student temp = arr[i][j2];
@@ -181,8 +181,6 @@ public class Student {
 		System.out.println("After");
 		matrix.SortById();
 		matrix.traverse();
-		
-		
 
 	}
 }
